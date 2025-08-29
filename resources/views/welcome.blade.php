@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<!--[if IE 8 ]><html class="ie" xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-US" lang="en-US"> <![endif]-->
+<!--[if (gte IE 9)|!(IE)]><!-->
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-US" lang="en-US">
+    <!--<![endif]-->
+    <head>
+        <meta charset="utf-8">
+        <title>Modave - Multipurpose eCommerce</title>
+        <meta name="author" content="themesflat.com">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+        <meta name="description" content="Themesflat Modave, Multipurpose eCommerce Template">
+        <!-- font -->
+        <link rel="stylesheet" href="css/fonts.css">
+        <link rel="stylesheet" href="css/font-icons.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/swiper-bundle.min.css">
+        <link rel="stylesheet" href="css/animate.css">
+        <link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
+        <link rel="stylesheet" type="text/css" href="css/styles.css"/>
+        <!-- Favicon and Touch Icons  -->
+        <link rel="shortcut icon" href="images/logo/favicon.png">
+        <link rel="apple-touch-icon-precomposed" href="images/logo/favicon.png">
+    </head>
+    <body class="preload-wrapper">
+        <!-- RTL -->
+        <a href="javascript:void(0);" id="toggle-rtl" class="btn-style-2 radius-3">
+            <span>RTL</span>
+        </a>
+        <!-- /RTL  -->
+        <!-- Scroll Top -->
+        <button id="scroll-top">
+            <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_15741_24194)">
+                    <path d="M3 11.9175L12 2.91748L21 11.9175H16.5V20.1675C16.5 20.3664 16.421 20.5572 16.2803 20.6978C16.1397 20.8385 15.9489 20.9175 15.75 20.9175H8.25C8.05109 20.9175 7.86032 20.8385 7.71967 20.6978C7.57902 20.5572 7.5 20.3664 7.5 20.1675V11.9175H3Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <defs>
+                    <clipPath id="clip0_15741_24194">
+                        <rect width="24" height="24" fill="white" transform="translate(0 0.66748)"/>
+                    </clipPath>
+                </defs>
+            </svg>
+        </button>
+        <!-- preload -->
+        <div class="preload preload-container">
+            <div class="preload-logo">
+                <div class="spinner"></div>
+            </div>
+        </div>
+        <!-- /preload -->
+        <div id="wrapper">
+            <!-- Section product -->
+            <section class="flat-spacing">
+                <div class="container">
+                    <div class="tf-shop-control">
+                        <div class="tf-control-filter">
+                            <a href="#filterShop" data-bs-toggle="offcanvas" aria-controls="filterShop" class="tf-btn-filter">
+                                <span class="icon icon-filter"></span>
+                                <span class="text">Filters</span>
+                            </a>
+                            <div class="d-none d-lg-flex shop-sale-text">
+                                <i class="icon icon-checkCircle"></i>
+                                <p class="text-caption-1">Shop sale items only</p>
+                            </div>
+                        </div>
+                        <ul class="tf-control-layout">
+                            
+                            <li class="tf-view-layout-switch sw-layout-2" data-value-layout="tf-col-2">
+                                <div class="item">
+                                    <svg class="icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="6" cy="6" r="2.5" stroke="#181818"/>
+                                        <circle cx="14" cy="6" r="2.5" stroke="#181818"/>
+                                        <circle cx="6" cy="14" r="2.5" stroke="#181818"/>
+                                        <circle cx="14" cy="14" r="2.5" stroke="#181818"/>
+                                    </svg>
+                                </div>
+                            </li>
+                            <li class="tf-view-layout-switch sw-layout-3" data-value-layout="tf-col-3">
+                                <div class="item">
+                                    <svg class="icon" width="22" height="20" viewBox="0 0 22 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="3" cy="6" r="2.5" stroke="#181818"/>
+                                        <circle cx="11" cy="6" r="2.5" stroke="#181818"/>
+                                        <circle cx="19" cy="6" r="2.5" stroke="#181818"/>
+                                        <circle cx="3" cy="14" r="2.5" stroke="#181818"/>
+                                        <circle cx="11" cy="14" r="2.5" stroke="#181818"/>
+                                        <circle cx="19" cy="14" r="2.5" stroke="#181818"/>
+                                    </svg>
+                                </div>
+                            </li>
+                            <li class="tf-view-layout-switch sw-layout-4 active" data-value-layout="tf-col-4">
+                                <div class="item">
+                                    <svg class="icon" width="30" height="20" viewBox="0 0 30 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="3" cy="6" r="2.5" stroke="#181818"/>
+                                        <circle cx="11" cy="6" r="2.5" stroke="#181818"/>
+                                        <circle cx="19" cy="6" r="2.5" stroke="#181818"/>
+                                        <circle cx="27" cy="6" r="2.5" stroke="#181818"/>
+                                        <circle cx="3" cy="14" r="2.5" stroke="#181818"/>
+                                        <circle cx="11" cy="14" r="2.5" stroke="#181818"/>
+                                        <circle cx="19" cy="14" r="2.5" stroke="#181818"/>
+                                        <circle cx="27" cy="14" r="2.5" stroke="#181818"/>
+                                    </svg>
+                                </div>
+                            </li>
+                            <li class="tf-view-layout-switch sw-layout-5" data-value-layout="tf-col-5">
+                                <div class="item">
+                                    <svg class="icon" width="38" height="20" viewBox="0 0 38 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="3" cy="6" r="2.5" stroke="#181818"/>
+                                        <circle cx="11" cy="6" r="2.5" stroke="#181818"/>
+                                        <circle cx="19" cy="6" r="2.5" stroke="#181818"/>
+                                        <circle cx="27" cy="6" r="2.5" stroke="#181818"/>
+                                        <circle cx="35" cy="6" r="2.5" stroke="#181818"/>
+                                        <circle cx="3" cy="14" r="2.5" stroke="#181818"/>
+                                        <circle cx="11" cy="14" r="2.5" stroke="#181818"/>
+                                        <circle cx="19" cy="14" r="2.5" stroke="#181818"/>
+                                        <circle cx="27" cy="14" r="2.5" stroke="#181818"/>
+                                        <circle cx="35" cy="14" r="2.5" stroke="#181818"/>
+                                    </svg>
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="tf-control-sorting">
+                            <p class="d-none d-lg-block text-caption-1">Sort by:</p>
+                            <div class="tf-dropdown-sort" data-bs-toggle="dropdown">
+                                <div class="btn-select">
+                                    <span class="text-sort-value">Best selling</span>
+                                    <span class="icon icon-arrow-down"></span>
+                                </div>
+                                <div class="dropdown-menu">
+                                    <div class="select-item" data-sort-value="best-selling">
+                                        <span class="text-value-item">Best selling</span>
+                                    </div>
+                                    <div class="select-item" data-sort-value="a-z">
+                                        <span class="text-value-item">Alphabetically, A-Z</span>
+                                    </div>
+                                    <div class="select-item" data-sort-value="z-a">
+                                        <span class="text-value-item">Alphabetically, Z-A</span>
+                                    </div>
+                                    <div class="select-item" data-sort-value="price-low-high">
+                                        <span class="text-value-item">Price, low to high</span>
+                                    </div>
+                                    <div class="select-item" data-sort-value="price-high-low">
+                                        <span class="text-value-item">Price, high to low</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="wrapper-control-shop">
+                        <div class="meta-filter-shop">
+                            <div id="product-count-grid" class="count-text"></div>
+                            <div id="product-count-list" class="count-text"></div>
+                            <div id="applied-filters"></div>
+                            <button id="remove-all" class="remove-all-filters text-btn-uppercase" style="display: none;">
+                                REMOVE ALL <i class="icon icon-close"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="tf-grid-layout wrapper-shop tf-col-4" id="gridLayout">
+                            <!-- card product 1 -->
+
+                            @if($data['data'])
+							@foreach($data['data'] as $item)
+
+                            <div class="card-product grid" data-availability="Out of stock" data-brand="adidas">
+                                <div class="card-product-wrapper">
+                                    <a href="#" class="product-img">
+                                        <img class="lazyload img-product" 
+                                            data-src="{{$item['image']}}" 
+                                            src="{{$item['image']}}" 
+                                            alt="image-product">
+                                        <img class="lazyload img-hover" 
+                                            data-src="{{$item['image']}}" 
+                                            src="{{$item['image']}}" 
+                                            alt="image-product">    
+                                    </a>
+                                    <div class="list-product-btn">
+                                        <a href="javascript:void(0);" class="box-icon wishlist btn-icon-action">
+                                            <span class="icon icon-heart"></span>
+                                            <span class="tooltip">Wishlist</span>
+                                        </a>
+                                        <a href="#compare" data-bs-toggle="offcanvas" aria-controls="compare" class="box-icon compare btn-icon-action">
+                                            <span class="icon icon-gitDiff"></span>
+                                            <span class="tooltip">Compare</span>
+                                        </a>
+                                        <a href="#" onclick="showQuickView('{{ route('produk_detail', ['id' => $item['id']]) }}')" data-bs-toggle="modal" class="box-icon quickview tf-btn-loading">
+                                            <span class="icon icon-eye"></span>
+                                            <span class="tooltip">Quick View </span>
+                                        </a>
+                                    </div>
+                                    <div class="list-btn-main">
+                                        <a href="#quickView" data-bs-toggle="modal" class="btn-main-product">Add To cart</a>
+                                    </div>
+                                </div>
+                                <div class="card-product-info">
+                                    <a href="product-detail.html" class="title link">{{$item['nama']}}</a>
+                                    <span class="price current-price">Rp.{{ number_format($item['harga'], 0, ',', '.') }}</span>
+                                </div>
+                            </div>
+
+                            @endforeach
+							@endif
+
+                            <!-- pagination -->
+                            <ul class="wg-pagination justify-content-center">
+                                <li class="active">
+                                    <a href="#" class="pagination-item text-button">1</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="pagination-item text-button">
+                                        <i class="icon-arrRight"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- /Section product -->
+            <!-- tf-has-purchased -->
+          
+            <!-- /tf-has-purchased -->
+            <!-- Footer -->
+            
+            <!-- /Footer -->
+            <!-- toolbar-bottom -->
+            <div class="tf-toolbar-bottom">
+                <div class="toolbar-item">
+                    <a href="shop-default-grid.html">
+                        <div class="toolbar-icon">
+                            <svg class="icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8.125 3.125H4.375C4.04348 3.125 3.72554 3.2567 3.49112 3.49112C3.2567 3.72554 3.125 4.04348 3.125 4.375V8.125C3.125 8.45652 3.2567 8.77446 3.49112 9.00888C3.72554 9.2433 4.04348 9.375 4.375 9.375H8.125C8.45652 9.375 8.77446 9.2433 9.00888 9.00888C9.2433 8.77446 9.375 8.45652 9.375 8.125V4.375C9.375 4.04348 9.2433 3.72554 9.00888 3.49112C8.77446 3.2567 8.45652 3.125 8.125 3.125ZM8.125 8.125H4.375V4.375H8.125V8.125ZM15.625 3.125H11.875C11.5435 3.125 11.2255 3.2567 10.9911 3.49112C10.7567 3.72554 10.625 4.04348 10.625 4.375V8.125C10.625 8.45652 10.7567 8.77446 10.9911 9.00888C11.2255 9.2433 11.5435 9.375 11.875 9.375H15.625C15.9565 9.375 16.2745 9.2433 16.5089 9.00888C16.7433 8.77446 16.875 8.45652 16.875 8.125V4.375C16.875 4.04348 16.7433 3.72554 16.5089 3.49112C16.2745 3.2567 15.9565 3.125 15.625 3.125ZM15.625 8.125H11.875V4.375H15.625V8.125ZM8.125 10.625H4.375C4.04348 10.625 3.72554 10.7567 3.49112 10.9911C3.2567 11.2255 3.125 11.5435 3.125 11.875V15.625C3.125 15.9565 3.2567 16.2745 3.49112 16.5089C3.72554 16.7433 4.04348 16.875 4.375 16.875H8.125C8.45652 16.875 8.77446 16.7433 9.00888 16.5089C9.2433 16.2745 9.375 15.9565 9.375 15.625V11.875C9.375 11.5435 9.2433 11.2255 9.00888 10.9911C8.77446 10.7567 8.45652 10.625 8.125 10.625ZM8.125 15.625H4.375V11.875H8.125V15.625ZM15.625 10.625H11.875C11.5435 10.625 11.2255 10.7567 10.9911 10.9911C10.7567 11.2255 10.625 11.5435 10.625 11.875V15.625C10.625 15.9565 10.7567 16.2745 10.9911 16.5089C11.2255 16.7433 11.5435 16.875 11.875 16.875H15.625C15.9565 16.875 16.2745 16.7433 16.5089 16.5089C16.7433 16.2745 16.875 15.9565 16.875 15.625V11.875C16.875 11.5435 16.7433 11.2255 16.5089 10.9911C16.2745 10.7567 15.9565 10.625 15.625 10.625ZM15.625 15.625H11.875V11.875H15.625V15.625Z" fill="#4D4E4F"/>
+                            </svg>
+                        </div>
+                        <div class="toolbar-label">Shop</div>
+                    </a>
+                </div>
+                <div class="toolbar-item">
+                    <a href="#filterShop" data-bs-toggle="offcanvas" aria-controls="filterShop">
+                        <div class="toolbar-icon">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3.125 6.87502H5.70312C5.84081 7.41278 6.15356 7.88942 6.59207 8.22979C7.03057 8.57017 7.56989 8.75492 8.125 8.75492C8.68011 8.75492 9.21943 8.57017 9.65793 8.22979C10.0964 7.88942 10.4092 7.41278 10.5469 6.87502H16.875C17.0408 6.87502 17.1997 6.80917 17.3169 6.69196C17.4342 6.57475 17.5 6.41578 17.5 6.25002C17.5 6.08426 17.4342 5.92529 17.3169 5.80808C17.1997 5.69087 17.0408 5.62502 16.875 5.62502H10.5469C10.4092 5.08726 10.0964 4.61062 9.65793 4.27024C9.21943 3.92987 8.68011 3.74512 8.125 3.74512C7.56989 3.74512 7.03057 3.92987 6.59207 4.27024C6.15356 4.61062 5.84081 5.08726 5.70312 5.62502H3.125C2.95924 5.62502 2.80027 5.69087 2.68306 5.80808C2.56585 5.92529 2.5 6.08426 2.5 6.25002C2.5 6.41578 2.56585 6.57475 2.68306 6.69196C2.80027 6.80917 2.95924 6.87502 3.125 6.87502ZM8.125 5.00002C8.37223 5.00002 8.6139 5.07333 8.81946 5.21068C9.02502 5.34803 9.18524 5.54326 9.27985 5.77167C9.37446 6.00007 9.39921 6.25141 9.35098 6.49388C9.30275 6.73636 9.1837 6.95909 9.00888 7.1339C8.83407 7.30872 8.61134 7.42777 8.36886 7.476C8.12639 7.52423 7.87505 7.49948 7.64665 7.40487C7.41824 7.31026 7.22301 7.15004 7.08566 6.94448C6.94831 6.73892 6.875 6.49725 6.875 6.25002C6.875 5.9185 7.0067 5.60056 7.24112 5.36614C7.47554 5.13172 7.79348 5.00002 8.125 5.00002ZM16.875 13.125H15.5469C15.4092 12.5873 15.0964 12.1106 14.6579 11.7702C14.2194 11.4299 13.6801 11.2451 13.125 11.2451C12.5699 11.2451 12.0306 11.4299 11.5921 11.7702C11.1536 12.1106 10.8408 12.5873 10.7031 13.125H3.125C2.95924 13.125 2.80027 13.1909 2.68306 13.3081C2.56585 13.4253 2.5 13.5843 2.5 13.75C2.5 13.9158 2.56585 14.0748 2.68306 14.192C2.80027 14.3092 2.95924 14.375 3.125 14.375H10.7031C10.8408 14.9128 11.1536 15.3894 11.5921 15.7298C12.0306 16.0702 12.5699 16.2549 13.125 16.2549C13.6801 16.2549 14.2194 16.0702 14.6579 15.7298C15.0964 15.3894 15.4092 14.9128 15.5469 14.375H16.875C17.0408 14.375 17.1997 14.3092 17.3169 14.192C17.4342 14.0748 17.5 13.9158 17.5 13.75C17.5 13.5843 17.4342 13.4253 17.3169 13.3081C17.1997 13.1909 17.0408 13.125 16.875 13.125ZM13.125 15C12.8778 15 12.6361 14.9267 12.4305 14.7894C12.225 14.652 12.0648 14.4568 11.9701 14.2284C11.8755 14 11.8508 13.7486 11.899 13.5062C11.9472 13.2637 12.0663 13.041 12.2411 12.8661C12.4159 12.6913 12.6387 12.5723 12.8811 12.524C13.1236 12.4758 13.3749 12.5006 13.6034 12.5952C13.8318 12.6898 14.027 12.85 14.1643 13.0556C14.3017 13.2611 14.375 13.5028 14.375 13.75C14.375 14.0815 14.2433 14.3995 14.0089 14.6339C13.7745 14.8683 13.4565 15 13.125 15Z" fill="#4D4E4F"/>
+                            </svg>
+                        </div>
+                        <div class="toolbar-label">Filters</div>
+                    </a>
+                </div>
+                <div class="toolbar-item">
+                    <a href="#search" data-bs-toggle="modal">
+                        <div class="toolbar-icon">
+                            <svg class="icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17.9419 17.058L14.0302 13.1471C15.1639 11.7859 15.7293 10.04 15.6086 8.27263C15.488 6.50524 14.6906 4.85241 13.3823 3.65797C12.074 2.46353 10.3557 1.81944 8.58462 1.85969C6.81357 1.89994 5.12622 2.62143 3.87358 3.87407C2.62094 5.12671 1.89945 6.81406 1.8592 8.5851C1.81895 10.3561 2.46304 12.0745 3.65748 13.3828C4.85192 14.691 6.50475 15.4884 8.27214 15.6091C10.0395 15.7298 11.7854 15.1644 13.1466 14.0306L17.0575 17.9424C17.1156 18.0004 17.1845 18.0465 17.2604 18.0779C17.3363 18.1094 17.4176 18.1255 17.4997 18.1255C17.5818 18.1255 17.6631 18.1094 17.739 18.0779C17.8149 18.0465 17.8838 18.0004 17.9419 17.9424C17.9999 17.8843 18.046 17.8154 18.0774 17.7395C18.1089 17.6636 18.125 17.5823 18.125 17.5002C18.125 17.4181 18.1089 17.3367 18.0774 17.2609C18.046 17.185 17.9999 17.1161 17.9419 17.058ZM3.12469 8.75018C3.12469 7.63766 3.45459 6.55012 4.07267 5.6251C4.69076 4.70007 5.56926 3.9791 6.5971 3.55336C7.62493 3.12761 8.75593 3.01622 9.84707 3.23326C10.9382 3.4503 11.9405 3.98603 12.7272 4.7727C13.5138 5.55937 14.0496 6.56165 14.2666 7.6528C14.4837 8.74394 14.3723 9.87494 13.9465 10.9028C13.5208 11.9306 12.7998 12.8091 11.8748 13.4272C10.9497 14.0453 9.86221 14.3752 8.74969 14.3752C7.25836 14.3735 5.82858 13.7804 4.77404 12.7258C3.71951 11.6713 3.12634 10.2415 3.12469 8.75018Z" fill="#4D4E4F"/>
+                            </svg>
+                        </div>
+                        <div class="toolbar-label">Search</div>
+                    </a>
+                </div>
+                <div class="toolbar-item">
+                    <a href="#wishlist" data-bs-toggle="modal">
+                        <div class="toolbar-icon">
+                            <svg class="icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17.4215 4.45326C16.5724 3.60627 15.4225 3.12997 14.2231 3.1285C13.0238 3.12704 11.8727 3.60054 11.0215 4.44545L9.99965 5.39467L8.97699 4.44232C8.12602 3.59373 6.9728 3.11795 5.77103 3.11963C4.56926 3.12132 3.41738 3.60034 2.56879 4.45131C1.7202 5.30228 1.24441 6.4555 1.2461 7.65727C1.24778 8.85904 1.7268 10.0109 2.57777 10.8595L9.55824 17.9423C9.6164 18.0014 9.68572 18.0483 9.76217 18.0803C9.83862 18.1123 9.92067 18.1288 10.0036 18.1288C10.0864 18.1288 10.1685 18.1123 10.2449 18.0803C10.3214 18.0483 10.3907 18.0014 10.4489 17.9423L17.4215 10.8595C18.2707 10.0098 18.7477 8.85768 18.7477 7.65639C18.7477 6.45509 18.2707 5.30296 17.4215 4.45326ZM16.5348 9.98139L9.99965 16.6095L3.46059 9.97514C2.8452 9.35975 2.49948 8.52511 2.49948 7.65482C2.49948 6.78454 2.8452 5.9499 3.46059 5.33451C4.07597 4.71913 4.91061 4.37341 5.7809 4.37341C6.65118 4.37341 7.48583 4.71913 8.10121 5.33451L8.11684 5.35014L9.57387 6.7056C9.68953 6.81324 9.84166 6.87307 9.99965 6.87307C10.1576 6.87307 10.3098 6.81324 10.4254 6.7056L11.8825 5.35014L11.8981 5.33451C12.5139 4.71954 13.3488 4.37438 14.219 4.37497C15.0893 4.37555 15.9237 4.72184 16.5387 5.33764C17.1537 5.95344 17.4988 6.78831 17.4983 7.6586C17.4977 8.52888 17.1514 9.36329 16.5356 9.97826L16.5348 9.98139Z" fill="#4D4E4F"/>
+                            </svg>
+                            <!-- <div class="toolbar-count">1</div> -->
+                        </div>
+                        <div class="toolbar-label">Wishlist</div>
+                    </a>
+                </div>
+                <div class="toolbar-item">
+                    <a href="#shoppingCart" data-bs-toggle="modal">
+                        <div class="toolbar-icon">
+                            <svg class="icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M13.75 8.23389V4.48389C13.75 3.48932 13.3549 2.5355 12.6517 1.83224C11.9484 1.12897 10.9946 0.733887 10 0.733887C9.00544 0.733887 8.05161 1.12897 7.34835 1.83224C6.64509 2.5355 6.25 3.48932 6.25 4.48389V8.23389M3.4375 6.35889H16.5625L17.5 17.6089H2.5L3.4375 6.35889Z" stroke="#4D4E4F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="toolbar-label">Cart</div>
+                    </a>
+                </div>
+            </div>
+            <!-- /toolbar-bottom -->
+        </div>
+        <!-- Filter -->
+        <div class="offcanvas offcanvas-start canvas-filter" id="filterShop">
+            <div class="canvas-wrapper">
+                <div class="canvas-header">
+                    <h5>Filters</h5>
+                    <span class="icon-close icon-close-popup" data-bs-dismiss="offcanvas" aria-label="Close"></span>
+                </div>
+                <div class="canvas-body">
+                    <div class="widget-facet facet-categories">
+                        <h6 class="facet-title">Product Categories</h6>
+                        <ul class="facet-content">
+                            <li>
+                                <a href="#" class="categories-item">
+                                    Bags <span class="count-cate">(112)</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="categories-item">
+                                    Booking <span class="count-cate">(32)</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="categories-item">
+                                    Clothing <span class="count-cate">(42)</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="categories-item active">
+                                    Women <span class="count-cate">(65)</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="categories-item">
+                                    Men <span class="count-cate">(13)</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="categories-item">
+                                    Shoes <span class="count-cate">(52)</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="categories-item">
+                                    Uncategorized <span class="count-cate">(14)</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                 
+                    
+                    
+                    <div class="widget-facet facet-fieldset">
+                        <h6 class="facet-title">Brands</h6>
+                        <div class="box-fieldset-item">
+                            <fieldset class="fieldset-item">
+                                <input type="checkbox" name="brand" class="tf-check" id="nike">
+                                <label for="nike">
+                                    Nike <span class="count-brand">(112)</span>
+                                </label>
+                            </fieldset>
+                            <fieldset class="fieldset-item">
+                                <input type="checkbox" name="brand" class="tf-check" id="LV">
+                                <label for="LV">
+                                    Louis Vuitton <span class="count-brand">(2)</span>
+                                </label>
+                            </fieldset>
+                            <fieldset class="fieldset-item">
+                                <input type="checkbox" name="brand" class="tf-check" id="hermes">
+                                <label for="hermes">
+                                    Hermes <span class="count-brand">(42)</span>
+                                </label>
+                            </fieldset>
+                            <fieldset class="fieldset-item">
+                                <input type="checkbox" name="brand" class="tf-check" id="gucci">
+                                <label for="gucci">
+                                    Gucci <span class="count-brand">(13)</span>
+                                </label>
+                            </fieldset>
+                            <fieldset class="fieldset-item">
+                                <input type="checkbox" name="brand" class="tf-check" id="zalando">
+                                <label for="zalando">
+                                    Zalando <span class="count-brand">(54)</span>
+                                </label>
+                            </fieldset>
+                            <fieldset class="fieldset-item">
+                                <input type="checkbox" name="brand" class="tf-check" id="adidas">
+                                <label for="adidas">
+                                    Adidas <span class="count-brand">(93)</span>
+                                </label>
+                            </fieldset>
+                        </div>
+                    </div>
+                </div>
+                <div class="canvas-bottom">
+                    <button id="reset-filter" class="tf-btn btn-reset">Reset Filters</button>
+                </div>
+            </div>
+        </div>
+        <!-- /Filter -->
+        <!-- search -->
+      
+        <!-- /search -->
+        <!-- modalDemo -->
+       
+        <!-- /modalDemo -->
+        <!-- mobile menu -->
+       
+        <!-- /mobile menu -->
+        <!-- quickView -->
+    <div class="modal fullRight fade modal-quick-view" id="quickView" >
+        <div class="modal-dialog">
+            <div class="modal-content">
+                
+                
+            </div>
+        </div>
+    </div>
+
+
+
+       
+        <!-- /quickView -->
+      
+    
+        <!-- Javascript -->
+        <script type="text/javascript" src="js/bootstrap.min.js"></script>
+        <script type="text/javascript" src="js/jquery.min.js"></script>
+        <script type="text/javascript" src="js/swiper-bundle.min.js"></script>
+        <script type="text/javascript" src="js/carousel.js"></script>
+        <script type="text/javascript" src="js/bootstrap-select.min.js"></script>
+        <script type="text/javascript" src="js/lazysize.min.js"></script>
+        <script type="text/javascript" src="js/count-down.js"></script>
+        <script type="text/javascript" src="js/wow.min.js"></script>
+        <script type="text/javascript" src="js/multiple-modal.js"></script>
+        <script type="text/javascript" src="js/nouislider.min.js"></script>
+        <script type="text/javascript" src="js/shop.js"></script>
+        <script type="text/javascript" src="js/main.js"></script>
+        <script src="js/sibforms.js" defer></script>
+        <script>
+            window.REQUIRED_CODE_ERROR_MESSAGE = 'Please choose a country code';
+            window.LOCALE = 'en';
+            window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE = "The information provided is invalid. Please review the field format and try again.";
+
+            window.REQUIRED_ERROR_MESSAGE = "This field cannot be left blank. ";
+
+            window.GENERIC_INVALID_MESSAGE = "The information provided is invalid. Please review the field format and try again.";
+
+            window.translation = {
+                common: {
+                    selectedList: '{quantity} list selected',
+                    selectedLists: '{quantity} lists selected'
+                }
+            };
+
+            var AUTOHIDE = Boolean(0);
+        </script>
+
+        <script>
+            function showQuickView(productId) {
+                const modal = $('#quickView');
+
+                // Tampilkan loading state di dalam modal
+                modal.find('.modal-content').html(`
+                    <div class="modal-body text-center py-5">
+                        <div class="spinner-border text-primary" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <p class="mt-2">Sedang memuat data produk...</p>
+                    </div>
+                `);
+                modal.modal('show');
+
+                
+
+                $.ajax({
+                    url: productId,
+                    type: 'GET',
+                    dataType: 'json',
+                    success: function(response) {
+                        try {
+                            const product = response.data; // Pastikan Anda mengakses data yang benar
+                            console.log(product);
+
+                            // Define your WhatsApp number
+                            const phoneNumber = '6282267219008'; // Ganti dengan nomor WhatsApp Anda
+                            
+                            // Build the message content
+                            const message = `Halo, saya ingin memesan produk ini: Nama Produk: ${product.nama},Total Harga: ${product.harga_formatted}`;
+
+                            // Build the full WhatsApp URL
+                            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+                            
+
+                            // Buat template HTML untuk mengisi konten modal
+                            const productHtml = `
+                            <div class="tf-quick-view-image">
+                    <div class="wrap-quick-view wrapper-scroll-quickview">
+                        <div class="quickView-item item-scroll-quickview" data-scroll-quickview="beige">
+                            <img class="ls-is-cached lazyloaded" 
+                                            data-src="${product.image}"
+                                            src="${product.image}"
+                                            alt="">
+                        </div>
+                    </div>
+                </div>
+                            
+                                     <div class="wrap">
+                    <div class="header">
+                        <h5 class="title">Quick View</h5>
+                        <span class="icon-close icon-close-popup" data-bs-dismiss="modal"></span>
+                    </div>
+                    <div class="tf-product-info-list">
+                        <div class="tf-product-info-heading">
+                            <div class="tf-product-info-name">
+                                <div class="text text-btn-uppercase">${product.kategori.deskripsi}</div>
+                                <h3 class="name">${product.nama}</h3>
+                                <div class="sub">
+                                    <div class="tf-product-info-rate">
+                                        <div class="list-star">
+                                            <i class="icon icon-star"></i>
+                                            <i class="icon icon-star"></i>
+                                            <i class="icon icon-star"></i>
+                                            <i class="icon icon-star"></i>
+                                            <i class="icon icon-star"></i>
+                                        </div>
+                                        <div class="text text-caption-1">(134 reviews)</div>
+                                    </div>
+                                    <div class="tf-product-info-sold">
+                                        <i class="icon icon-lightning"></i>
+                                        <div class="text text-caption-1">18&nbsp;sold in last&nbsp;32&nbsp;hours</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tf-product-info-desc">
+                                <div class="tf-product-info-price">
+                                    <h5 class="price-on-sale font-2">${product.harga_formatted}</h5>
+                                </div>
+                                <p>${product.deskripsi}</p>
+                                <div class="tf-product-info-liveview">
+                                    <i class="icon icon-eye"></i>
+                                    <p class="text-caption-1"><span class="liveview-count">28</span> people are viewing this right now</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tf-product-info-choose-option">
+                            
+                            <div class="tf-product-info-quantity">
+                                <div class="title mb_12">Quantity:</div>
+                                <div class="wg-quantity">
+                                    <span class="btn-quantity btn-decrease">-</span>
+                                    <input class="quantity-product" type="text" name="number" value="1">
+                                    <span class="btn-quantity btn-increase">+</span>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="tf-product-info-by-btn mb_10">
+                                    <a href="${whatsappUrl}" target="_blank" class="btn-style-2 flex-grow-1 text-btn-uppercase fw-6 show-shopping-cart"><span>Add to cart -&nbsp;</span><span class="tf-qty-price total-price">${product.harga_formatted}</span></a>
+                                    <a href="#compare" data-bs-toggle="offcanvas" aria-controls="compare" class="box-icon hover-tooltip compare btn-icon-action show-compare">
+                                        <span class="icon icon-gitDiff"></span>
+                                        <span class="tooltip text-caption-2">Compare</span>
+                                    </a>
+                                    <a href="javascript:void(0);" class="box-icon hover-tooltip text-caption-2 wishlist btn-icon-action">
+                                        <span class="icon icon-heart"></span>
+                                        <span class="tooltip text-caption-2">Wishlist</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                            
+                    </div>
+                </div>
+                            `;
+
+                            // Ganti seluruh konten modal dengan konten baru
+                            modal.find('.modal-content').html(productHtml);
+                             attachQuantityListeners();
+
+                        } catch (error) {
+                            console.error("Kesalahan saat mengolah data produk:", error);
+                            modal.find('.modal-content').html('<div class="modal-body text-center py-5 text-danger">Data produk tidak valid.</div>');
+                        }
+                    },
+                    error: function(xhr, status, error) {
+                        console.error("Gagal mengambil data produk:", error);
+                        modal.find('.modal-content').html('<div class="modal-body text-center py-5 text-danger">Terjadi kesalahan. Coba lagi nanti.</div>');
+                    }
+                });
+            }
+
+            // Fungsi helper untuk format angka
+            function numberWithCommas(x) {
+                return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+            }
+            function attachQuantityListeners() {
+                const decreaseBtn = $('#btn-decrease');
+                const increaseBtn = $('#btn-increase');
+                const quantityInput = $('#quantity-input');
+
+                // Decrease quantity
+                decreaseBtn.on('click', function() {
+                    let currentValue = parseInt(quantityInput.val());
+                    if (currentValue > 1) {
+                        quantityInput.val(currentValue - 1);
+                    }
+                });
+
+                // Increase quantity
+                increaseBtn.on('click', function() {
+                    let currentValue = parseInt(quantityInput.val());
+                    // You could add a check for max stock here if you have that data
+                    quantityInput.val(currentValue + 1);
+                });
+
+                // Handle manual input to prevent non-numbers and numbers less than 1
+                quantityInput.on('change', function() {
+                    let value = parseInt(quantityInput.val());
+                    if (isNaN(value) || value < 1) {
+                        quantityInput.val(1);
+                    }
+                });
+            }
+
+        </script>
+    </body>
+</html>
